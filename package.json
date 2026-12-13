@@ -1,0 +1,10 @@
+{
+  "name": "wb-server",
+  "version": "1.0.0",
+  "description": "Simple HTTP server for WB repository",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "license": "MIT"
+}
